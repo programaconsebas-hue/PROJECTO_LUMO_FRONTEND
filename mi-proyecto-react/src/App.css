@@ -1,0 +1,123 @@
+/* 1. RESET Y CONFIGURACIÓN GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f4f7f6;
+  color: #1e293b;
+}
+
+/* Hace que la app ocupe toda la pantalla y el footer quede siempre abajo */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 2. ENCABEZADO (Barra superior oscura) */
+.encabezado {
+  background-color: #03851da0;
+  color: #ffffff;
+  padding: 16px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.encabezado h1, .logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.auth-links {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.auth-links a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+/* Estilo botón Iniciar Sesión */
+/* Estilo unificado para Iniciar Sesión y Registrarse */
+.auth-links a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: #2ecc71;
+  color: #0d2040;
+  transition: all 0.2s;
+}
+
+.auth-links a:hover {
+  background-color: #27ae60;
+}
+/* 3. MENÚ DE NAVEGACIÓN SECUNDARIO */
+.menu-principal {
+  background-color: #162e58;
+  padding: 12px 5%;
+  display: flex;
+  gap: 24px;
+  border-bottom: 3px solid #2ecc71;
+}
+
+.menu-principal a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.menu-principal a:hover {
+  color: #ffffff;
+}
+
+/* 4. CONTENIDO PRINCIPAL */
+.contenido-principal {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 32px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(13, 32, 64, 0.06);
+}
+
+.contenido-principal h2 {
+  color: #0d2040;
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+.contenido-principal p {
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* 5. PIE DE PÁGINA */
+.footer {
+  background-color: #0d2040;
+  color: #94a3b8;
+  text-align: center;
+  padding: 18px;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
