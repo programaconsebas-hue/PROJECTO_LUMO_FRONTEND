@@ -1,5 +1,6 @@
 import SearchForm from "./SearchForm";
 
+
 function Hero() {
   return (
     <section className="hero">

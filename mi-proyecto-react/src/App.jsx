@@ -1,19 +1,20 @@
-import './App.css'
-import { Route, Routes } from 'react-router-dom'
-import Inicio from './paginas/Inicio'
-import Registro from './paginas/Registro'
-import Login from './paginas/Login'
+import Inicio from "./paginas/Inicio";
+import Login from "./paginas/Login";
+import PasswordRecovery from "./paginas/PasswordRecovery";
+import Registro from "./paginas/Registro";
 
-function App() {
-  return (
-    <>
-      <Routes>
-        <Route path="/" element={<Inicio />} />
-        <Route path="/registro" element={<Registro />} />
-        <Route path="/iniciar-sesion" element={<Login />} />
-      </Routes>
-    </>
-  )
+export default function App() {
+  if (window.location.pathname === "/recuperar-contrasena") {
+    return <PasswordRecovery />;
+  }
+
+  if (window.location.pathname === "/iniciar-sesion") {
+    return <Login />;
+  }
+
+  if (window.location.pathname === "/registro") {
+    return <Registro />;
+  }
+
+  return <Inicio />;
 }
-
-export default App

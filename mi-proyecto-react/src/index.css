@@ -230,8 +230,8 @@ nav a.active,
   background: #064f54;
 }
 
-.register-page .account-links .login {
-  order: -1;
+.account-links .login-active {
+  color: var(--teal-dark);
 }
 
 .menu-toggle {
@@ -646,6 +646,80 @@ footer a:hover {
   box-shadow: 0 2px 6px rgba(17, 24, 39, 0.04);
 }
 
+.login-main {
+  min-height: 820px;
+}
+
+.login-card {
+  padding-top: 41px;
+  padding-bottom: 38px;
+}
+
+.recovery-main {
+  min-height: 704px;
+}
+
+.recovery-card {
+  padding: 39px;
+}
+
+.recovery-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 23px;
+  color: var(--teal-dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.recovery-back span {
+  font-size: 20px;
+  line-height: 0;
+}
+
+.recovery-back:hover {
+  color: #064f54;
+}
+
+.recovery-subtitle {
+  max-width: 385px;
+  line-height: 1.35;
+}
+
+.recovery-form {
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.recovery-submit {
+  margin-top: 7px;
+}
+
+.recovery-help {
+  margin-top: 24px;
+  padding: 17px 16px;
+  border-radius: 8px;
+  background: #f8f9fa;
+}
+
+.recovery-help strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.recovery-help p {
+  color: #747e90;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.recovery-help a {
+  color: var(--teal-dark);
+  font-weight: 700;
+}
+
 .register-card h1 {
   font-size: 30px;
   line-height: 1.2;
@@ -759,6 +833,17 @@ footer a:hover {
   cursor: pointer;
 }
 
+.password-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.password-label a {
+  color: var(--teal-dark);
+  font-weight: 600;
+}
+
 .terms-check {
   display: flex;
   align-items: center;
@@ -780,6 +865,14 @@ footer a:hover {
   color: var(--teal-dark);
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+.remember-check {
+  margin-top: 3px;
+}
+
+.remember-check input {
+  accent-color: var(--teal);
 }
 
 .register-submit {
